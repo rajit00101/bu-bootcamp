@@ -6,7 +6,7 @@ void swap(int *a, int *b) {
     *b = temp;
 }
 
-// This function receives copies of the values. It cannot change the originals.
+// This function receives copies of the values, not addresses, so it cannot change the originals.
 void broken_swap(int a, int b) {
     int temp = a;
     a = b;
