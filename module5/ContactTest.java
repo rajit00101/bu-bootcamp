@@ -38,4 +38,11 @@ public class ContactTest {
     void toString_containsPhone() {
         assertTrue(contact.toString().contains("+1 617 555 0101"));
     }
+
+    @Test
+    void getPhone_keepsNumbersSeparate_forContactsWithTheSameName() {
+        Contact secondContact = new Contact("Ada Lovelace", "+1 617 555 0102");
+        assertEquals("+1 617 555 0101", contact.getPhone());
+        assertEquals("+1 617 555 0102", secondContact.getPhone());
+    }
 }
